@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Jatin Narayan Gupta. Founder of CampusLink. Full-stack and AI developer. CSE at DTU.">
+  <img src="assets/hero.svg" width="100%" alt="Jatin Narayan Gupta. Founder of CampusLink. Full-stack and AI developer. CSE at DTU, Delhi. A radar sweeps across his projects.">
 </p>
 
 <p align="center">
@@ -8,47 +8,66 @@
   <a href="https://leetcode.com/u/T3CVlLhObW/"><img src="assets/btn-leetcode.svg" height="38" alt="LeetCode"></a>
 </p>
 
-I find a problem around me, build the product, then get people to use it. I started CampusLink at Delhi Technological University in May 2025, and I look after its product, code and community.
-
-## What I'm building
+I find a problem around me, build the product, then get people to use it.
 
 <a href="https://campuslink.tech"><img src="assets/campuslink.svg" width="100%" alt="CampusLink. Students post small tasks, other students get paid to do them. 4,000+ DTU students, a ₹1,00,000 Delhi Government grant, and pre-incubation at DTU-IIF."></a>
 
-CampusLink helps college students earn, gain real work experience and get things done on campus. The community grew organically, with ratings, appeals and moderation to help keep it fair. The code is private, but I'm happy to talk about how it's built.
+I started CampusLink at Delhi Technological University in May 2025, and I look after its product, code and community. The code is private, but I'm happy to talk about how it's built.
 
-## What I've shipped
+## Go on, press one
 
-<table>
-  <tr>
-    <td width="84"><img src="assets/icon-lastcircle.svg" width="64" alt=""></td>
-    <td><b><a href="https://hide-and-seek-cxf9.onrender.com">Last Circle</a></b><br>Real-life hide and seek. Hide for real while the circle on the map keeps shrinking.<br><sub>JavaScript, Leaflet, Android</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/icon-chess.svg" width="64" alt=""></td>
-    <td><b><a href="https://github.com/thejng/chessopedia-gpt">Chessopedia-GPT</a></b><br>A chess assistant that runs entirely on your own machine and looks up its facts before answering.<br><sub>Next.js, Qdrant, Ollama, Qwen</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/icon-stock.svg" width="64" alt=""></td>
-    <td><b><a href="https://github.com/thejng/StockPredictorAi">Stock Predictor AI</a></b><br>Combines price forecasts with news sentiment. An experiment, not financial advice.<br><sub>FastAPI, PyTorch, FinBERT, XGBoost, Next.js</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/icon-volunteer.svg" width="64" alt=""></td>
-    <td><b><a href="https://github.com/thejng/VolunteerConnect">VolunteerConnect</a></b><br>Connects students with NGOs, with QR attendance and certificates. Recognised at a national conference.<br><sub>React, TypeScript, Supabase</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/icon-finalprep.svg" width="64" alt=""></td>
-    <td><b><a href="https://finalprepai.vercel.app">FinalPrep AI</a></b> · <a href="https://github.com/thejng/finalprep-ai">code</a><br>Upload past exam papers and see which questions and topics keep coming back.<br><sub>Next.js</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/icon-tvara.svg" width="64" alt=""></td>
-    <td><b>TVARA</b> · <a href="https://github.com/thejng/tvara-frontend">frontend</a> · <a href="https://github.com/thejng/tvara-backend">backend</a><br>Simulates railway sections and suggests which train should go first. Built as a team.<br><sub>Python, Flask, Next.js</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://hide-and-seek-cxf9.onrender.com"><img src="assets/card-lastcircle.svg" width="390" alt="Play Last Circle: real-life hide and seek where the safe zone on the map keeps shrinking."></a>
+  <a href="https://undercover-missions.onrender.com"><img src="assets/card-undercover.svg" width="390" alt="Play Undercover: a party game of secret targets and silly dares."></a>
+  <a href="https://github.com/thejng/jng-sidekick"><img src="assets/card-sidekick.svg" width="390" alt="Get JNG's Sidekick: a Chrome side panel that fills forms and catches deadlines, with no API key."></a>
+  <a href="https://finalprepai.vercel.app"><img src="assets/card-finalprep.svg" width="390" alt="Open FinalPrep AI: upload your syllabus and past papers, and get ten questions likely to come up."></a>
+  <a href="https://github.com/thejng/chessopedia-gpt"><img src="assets/card-chess.svg" width="390" alt="Chessopedia-GPT code: a chess assistant that runs on your own machine and checks facts first."></a>
+  <a href="https://github.com/thejng/VolunteerConnect"><img src="assets/card-volunteer.svg" width="390" alt="VolunteerConnect code: matches students with NGOs, with QR attendance and certificates."></a>
+  <a href="https://github.com/thejng/StockPredictorAi"><img src="assets/card-stock.svg" width="390" alt="Stock Predictor AI code: price forecasts plus the mood of the news. An experiment, not advice."></a>
+  <a href="https://github.com/thejng/tvara-frontend"><img src="assets/card-tvara.svg" width="390" alt="TVARA code: simulates a railway section and suggests which train goes first. A team project."></a>
+</p>
+
+<p align="center"><sub>The two games run on free servers, so the first visit can take about a minute to wake up.<br>More code: <a href="https://github.com/thejng/last-circle">Last Circle</a>, <a href="https://github.com/thejng/undercover">Undercover</a>, <a href="https://github.com/thejng/finalprep-ai">FinalPrep AI</a>, <a href="https://github.com/thejng/tvara-backend">TVARA backend</a></sub></p>
+
+## I'm hiding on this page. Find me.
+
+Five spots, one of me. Open them until you catch me.
+
+<details>
+<summary><b>The library</b></summary>
+
+Empty. Just a pile of past exam papers and a list of ten questions that might be next. [See the list.](https://finalprepai.vercel.app)
+
+</details>
+<details>
+<summary><b>Under a canteen table</b></summary>
+
+Only a folded paper chit. It says your target is you. [Best not to ask.](https://undercover-missions.onrender.com)
+
+</details>
+<details>
+<summary><b>The chess club</b></summary>
+
+A laptop is answering chess questions with the Wi-Fi off. [Here's how.](https://github.com/thejng/chessopedia-gpt)
+
+</details>
+<details>
+<summary><b>Inside a sign-up form</b></summary>
+
+Already filled in. You just missed [whoever did it](https://github.com/thejng/jng-sidekick).
+
+</details>
+<details>
+<summary><b>Behind the code</b></summary>
+
+**You got me.** Fair play. Your turn to hide, or [say hi on LinkedIn](https://www.linkedin.com/in/jatin-narayan-gupta-347309318/), which is easier.
+
+</details>
 
 ## What I work with
 
 **Product:** React, Next.js, Node.js, Express, TypeScript, Firebase<br>
-**AI:** PyTorch, RAG, vector search, local LLMs, Python<br>
+**AI:** Python, PyTorch, RAG, vector search, local LLMs<br>
 **Data:** MongoDB, PostgreSQL, MySQL, Supabase, Qdrant
 
-Building something for students, or hiring someone who builds end to end? [Message me on LinkedIn](https://www.linkedin.com/in/jatin-narayan-gupta-347309318/).
+Building something for students, or hiring someone who builds end to end? **[Message me](https://www.linkedin.com/in/jatin-narayan-gupta-347309318/).**
