@@ -20,7 +20,7 @@ I started CampusLink at Delhi Technological University in May 2025, and I look a
   <a href="https://hide-and-seek-cxf9.onrender.com"><img src="assets/card-lastcircle.svg" width="390" alt="Play Last Circle: real-life hide and seek where the safe zone on the map keeps shrinking."></a>
   <a href="https://undercover-missions.onrender.com"><img src="assets/card-undercover.svg" width="390" alt="Play Undercover: a party game of secret targets and silly dares."></a>
   <a href="https://github.com/thejng/jng-sidekick"><img src="assets/card-sidekick.svg" width="390" alt="Get JNG's Sidekick: a Chrome side panel that fills forms and catches deadlines, with no API key."></a>
-  <a href="https://finalprepai.vercel.app"><img src="assets/card-finalprep.svg" width="390" alt="Open FinalPrep AI: upload your syllabus and past papers, and get ten questions likely to come up."></a>
+  <a href="https://github.com/thejng/finalprep-ai"><img src="assets/card-finalprep.svg" width="390" alt="FinalPrep AI: upload your syllabus and past papers, and get ten questions likely to come up."></a>
   <a href="https://github.com/thejng/chessopedia-gpt"><img src="assets/card-chess.svg" width="390" alt="Chessopedia-GPT code: a chess assistant that runs on your own machine and checks facts first."></a>
   <a href="https://github.com/thejng/VolunteerConnect"><img src="assets/card-volunteer.svg" width="390" alt="VolunteerConnect code: matches students with NGOs, with QR attendance and certificates."></a>
   <a href="https://github.com/thejng/StockPredictorAi"><img src="assets/card-stock.svg" width="390" alt="Stock Predictor AI code: price forecasts plus the mood of the news. An experiment, not advice."></a>
@@ -36,7 +36,7 @@ Five spots, one of me. Open them until you catch me.
 <details>
 <summary><b>The library</b></summary>
 
-Empty. Just a pile of past exam papers and a list of ten questions that might be next. [See the list.](https://finalprepai.vercel.app)
+Empty. Just a pile of past exam papers and a list of ten questions that might be next. [See the list.](https://github.com/thejng/finalprep-ai)
 
 </details>
 <details>
